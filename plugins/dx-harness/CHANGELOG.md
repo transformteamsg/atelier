@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- **Run a check before listing it as manual**: `dx-create-pr` tells the agent to run any check it can run, put the result in the Test plan, list only what needs a person under Manual verification, and write `None` when nothing is left ([#619](https://github.com/transformteamsg/dx-harness/issues/619)).
+
 ## 0.9.0 (2026-11-05)
 
 ### Added
